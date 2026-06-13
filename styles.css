@@ -215,6 +215,47 @@ em { color: var(--gold-soft); font-style: italic; }
 }
 .stat__label { display: block; margin-top: 0.6rem; color: var(--muted); font-size: 0.95rem; line-height: 1.4; }
 
+/* ---------- market positioning (magic quadrants) ---------- */
+.positioning {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.8rem, 2vw, 1.4rem); margin: 1.4rem 0;
+}
+.quad-card {
+  background: rgba(22, 22, 31, 0.5); border: 1px solid var(--line);
+  border-radius: 14px; padding: 1rem 0.8rem 1.1rem;
+}
+.quad__title {
+  text-align: center; color: var(--purple); letter-spacing: 0.14em;
+  text-transform: uppercase; font-size: 0.66rem; margin-bottom: 0.7rem;
+}
+.quad {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  align-items: center; justify-items: center; gap: 5px;
+}
+.quad__core { grid-column: 2; grid-row: 2; width: 100%; }
+.quad__svg { width: 100%; max-width: 190px; height: auto; display: block; margin: 0 auto; }
+.quad__hot   { fill: var(--gold); opacity: 0.13; }
+.quad__axis  { stroke: rgba(232, 196, 104, 0.32); stroke-width: 1; }
+.quad__dot   { fill: var(--dim); }
+.quad__star  { fill: var(--gold); font-size: 17px; text-anchor: middle;
+               filter: drop-shadow(0 0 5px rgba(232, 196, 104, 0.7)); }
+.quad__her   { fill: var(--gold-soft); font-family: var(--mono); font-size: 7px;
+               text-anchor: middle; letter-spacing: 0.06em; }
+
+.quad__lbl {
+  font-family: var(--mono); font-size: 0.6rem; line-height: 1.25;
+  color: var(--muted); text-align: center; max-width: 13ch;
+}
+.quad__lbl--top    { grid-column: 2; grid-row: 1; color: var(--gold-soft); }
+.quad__lbl--right  { grid-column: 3; grid-row: 2; color: var(--gold-soft); }
+.quad__lbl--bottom { grid-column: 2; grid-row: 3; }
+.quad__lbl--left   { grid-column: 1; grid-row: 2; text-align: right; }
+
+/* let chart-heavy slides scroll instead of clipping on short/narrow screens */
+.slide--scroll { justify-content: flex-start; overflow-y: auto; padding-top: clamp(2.5rem, 7vh, 4.5rem); }
+
 /* ---------- quotes ---------- */
 .quote {
   font-family: var(--serif); font-style: italic;
@@ -301,6 +342,8 @@ em { color: var(--gold-soft); font-style: italic; }
 /* ---------- responsive ---------- */
 @media (max-width: 720px) {
   .stats { grid-template-columns: 1fr; }
+  .positioning { grid-template-columns: 1fr; gap: 1rem; }
+  .quad__svg { max-width: 220px; }
   .map__row { grid-template-columns: 1fr; gap: 0.2rem; padding: 0.7rem 0; text-align: left; }
   .map__arrow { display: none; }
   .map__to { font-size: 1.15rem; }
