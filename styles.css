@@ -253,6 +253,36 @@ em { color: var(--gold-soft); font-style: italic; }
 .quad__lbl--bottom { grid-column: 2; grid-row: 3; }
 .quad__lbl--left   { grid-column: 1; grid-row: 2; text-align: right; }
 
+/* ---------- radar / character sheet ---------- */
+.radar-wrap { max-width: 430px; margin: 1.2rem auto 0.4rem; }
+.radar-svg { width: 100%; height: auto; display: block; }
+.radar__ring  { fill: none; stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+.radar__spoke { stroke: rgba(255,255,255,0.08); stroke-width: 1; }
+.radar__area  {
+  fill: var(--purple); fill-opacity: 0.22;
+  stroke: var(--gold); stroke-width: 2; stroke-linejoin: round;
+  filter: drop-shadow(0 0 6px rgba(232,196,104,0.45));
+}
+.radar__dot { fill: var(--gold); }
+.radar__lbl { font-family: var(--mono); font-size: 8px; fill: var(--muted); letter-spacing: 0.04em; }
+.radar__val { fill: var(--gold-soft); }
+
+/* ---------- growth / opportunity curve ---------- */
+.growth-wrap { max-width: 720px; margin: 1.4rem auto 0.4rem; }
+.growth-svg { width: 100%; height: auto; display: block; }
+.growth__axis { stroke: rgba(255,255,255,0.16); stroke-width: 1; }
+.growth__area { fill: url(#growGrad); }
+.growth__line {
+  fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-linecap: round;
+  filter: drop-shadow(0 0 5px rgba(232,196,104,0.5));
+}
+.growth__dash { stroke: var(--purple); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.55; }
+.growth__dot { fill: var(--gold); }
+.growth__dot--big { fill: var(--gold-soft); filter: drop-shadow(0 0 7px rgba(232,196,104,0.85)); }
+.chart-anno { font-family: var(--mono); font-size: 8.5px; fill: var(--muted); letter-spacing: 0.03em; }
+.chart-anno--gold { fill: var(--gold-soft); }
+.chart-anno--big { font-family: var(--mono); font-size: 11px; fill: var(--gold); letter-spacing: 0.03em; }
+
 /* let chart-heavy slides scroll instead of clipping on short/narrow screens */
 .slide--scroll { justify-content: flex-start; overflow-y: auto; padding-top: clamp(2.5rem, 7vh, 4.5rem); }
 

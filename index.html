@@ -271,10 +271,94 @@
       </div>
     </section>
 
-    <!-- 09 · MINDSET -->
-    <section class="slide" id="slide-9">
+    <!-- 09 · CHARACTER SHEET (radar) -->
+    <section class="slide slide--scroll" id="slide-9">
       <div class="slide__inner">
-        <p class="kicker">08 — OPERATING SYSTEM</p>
+        <p class="kicker">08 — THE STAT SHEET</p>
+        <h2 class="title">Character <span class="accent">sheet</span>.</h2>
+        <p class="body">Independently benchmarked. Don't ask against whom.</p>
+
+        <div class="radar-wrap">
+          <svg class="radar-svg" viewBox="-50 -24 300 256" role="img" aria-label="Personality stats radar chart, nearly maxed except mercy">
+            <!-- grid rings -->
+            <polygon class="radar__ring" points="100,22 167.5,61 167.5,139 100,178 32.5,139 32.5,61" />
+            <polygon class="radar__ring" points="100,48.5 144.6,74.3 144.6,125.7 100,151.5 55.4,125.7 55.4,74.3" />
+            <polygon class="radar__ring" points="100,74.3 122.3,87.1 122.3,112.9 100,125.7 77.7,112.9 77.7,87.1" />
+            <!-- spokes -->
+            <line class="radar__spoke" x1="100" y1="100" x2="100" y2="22" />
+            <line class="radar__spoke" x1="100" y1="100" x2="167.5" y2="61" />
+            <line class="radar__spoke" x1="100" y1="100" x2="167.5" y2="139" />
+            <line class="radar__spoke" x1="100" y1="100" x2="100" y2="178" />
+            <line class="radar__spoke" x1="100" y1="100" x2="32.5" y2="139" />
+            <line class="radar__spoke" x1="100" y1="100" x2="32.5" y2="61" />
+            <!-- data shape -->
+            <polygon class="radar__area" points="100,22 165.5,62.2 164.9,137.4 100,172.5 33.1,138.6 91.9,95.3" />
+            <circle class="radar__dot" cx="100"   cy="22"    r="2.6" />
+            <circle class="radar__dot" cx="165.5" cy="62.2"  r="2.6" />
+            <circle class="radar__dot" cx="164.9" cy="137.4" r="2.6" />
+            <circle class="radar__dot" cx="100"   cy="172.5" r="2.6" />
+            <circle class="radar__dot" cx="33.1"  cy="138.6" r="2.6" />
+            <circle class="radar__dot" cx="91.9"  cy="95.3"  r="2.6" />
+            <!-- axis labels -->
+            <text class="radar__lbl" x="100" y="12"  text-anchor="middle">LOYALTY <tspan class="radar__val">100</tspan></text>
+            <text class="radar__lbl" x="176" y="55"  text-anchor="start">HONESTY <tspan class="radar__val">97</tspan></text>
+            <text class="radar__lbl" x="176" y="150" text-anchor="start">INTELLECT <tspan class="radar__val">96</tspan></text>
+            <text class="radar__lbl" x="100" y="198" text-anchor="middle">HUMOUR <tspan class="radar__val">93</tspan></text>
+            <text class="radar__lbl" x="24"  y="150" text-anchor="end">EMPATHY <tspan class="radar__val">99</tspan></text>
+            <text class="radar__lbl" x="24"  y="55"  text-anchor="end">MERCY <tspan class="radar__val">12</tspan></text>
+          </svg>
+        </div>
+
+        <p class="mono dim">* scale caps at 100; she keeps filing overflow bugs. ** mercy subindex still in early access.</p>
+      </div>
+    </section>
+
+    <!-- 10 · THE OPPORTUNITY (growth curve) -->
+    <section class="slide slide--scroll" id="slide-10">
+      <div class="slide__inner">
+        <p class="kicker">09 — THE OPPORTUNITY</p>
+        <h2 class="title">The <span class="accent">opportunity</span>.</h2>
+        <p class="body">Perceived value vs. actual value. The market hasn't caught up yet. Get in before it corrects.</p>
+
+        <div class="growth-wrap">
+          <svg class="growth-svg" viewBox="0 0 340 210" role="img" aria-label="$ZHANEL valuation curve rising steeply toward hire">
+            <defs>
+              <linearGradient id="growGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e8c468" stop-opacity="0.34" />
+                <stop offset="1" stop-color="#e8c468" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <!-- axes -->
+            <line class="growth__axis" x1="44" y1="18"  x2="44"  y2="172" />
+            <line class="growth__axis" x1="44" y1="172" x2="322" y2="172" />
+            <!-- 'today' marker -->
+            <line class="growth__dash" x1="200" y1="172" x2="200" y2="126" />
+            <!-- area + curve -->
+            <path class="growth__area" d="M44,158 C 110,152 150,146 182,132 C 214,118 240,104 262,84 C 286,62 304,40 318,22 L318,172 L44,172 Z" />
+            <path class="growth__line" d="M44,158 C 110,152 150,146 182,132 C 214,118 240,104 262,84 C 286,62 304,40 318,22" />
+            <!-- markers -->
+            <circle class="growth__dot" cx="200" cy="126" r="3.4" />
+            <circle class="growth__dot--big" cx="318" cy="22" r="4.6" />
+            <!-- annotations -->
+            <text class="chart-anno chart-anno--gold" x="44" y="13" text-anchor="start">$ZHANEL</text>
+            <text class="chart-anno" x="206" y="120" text-anchor="start">you are here</text>
+            <text class="chart-anno" x="120" y="150" text-anchor="start">“currently undervalued”</text>
+            <text class="chart-anno--big" x="314" y="36" text-anchor="end">↑ ∞ when hired</text>
+            <!-- x ticks -->
+            <text class="chart-anno" x="60"  y="186" text-anchor="middle">2023</text>
+            <text class="chart-anno" x="200" y="186" text-anchor="middle">today</text>
+            <text class="chart-anno" x="315" y="186" text-anchor="middle">hired</text>
+          </svg>
+        </div>
+
+        <p class="mono dim">not financial advice. extremely emotional advice. <span class="accent">buy the dip.</span></p>
+      </div>
+    </section>
+
+    <!-- 11 · MINDSET -->
+    <section class="slide" id="slide-11">
+      <div class="slide__inner">
+        <p class="kicker">10 — OPERATING SYSTEM</p>
         <h2 class="title">Runs on <span class="accent">intention</span>.</h2>
         <p class="lede">Mindful and deliberate about her mental and physical health — not by accident, by choice, every single day.</p>
         <p class="body wide">She actually <em>means</em> it when she says she loves her life and chooses to be happy today. You
@@ -283,10 +367,10 @@
       </div>
     </section>
 
-    <!-- 10 · VALUES -->
-    <section class="slide" id="slide-10">
+    <!-- 12 · VALUES -->
+    <section class="slide" id="slide-12">
       <div class="slide__inner">
-        <p class="kicker">09 — VALUES</p>
+        <p class="kicker">11 — VALUES</p>
         <h2 class="title">A <span class="accent">beautiful mind</span>.</h2>
         <p class="body wide">Talk to her for five minutes and it's obvious she knows what actually matters in this life:
           family, friends, a partner, real human connection. Not the stuff. Not the status. The people.</p>
@@ -294,10 +378,10 @@
       </div>
     </section>
 
-    <!-- 11 · MISSION -->
-    <section class="slide" id="slide-11">
+    <!-- 13 · MISSION -->
+    <section class="slide" id="slide-13">
       <div class="slide__inner">
-        <p class="kicker">10 — THE MISSION</p>
+        <p class="kicker">12 — THE MISSION</p>
         <h2 class="title">Her dream job is to <span class="accent">help people</span>.</h2>
         <p class="body wide">Ask her what she really wants to do one day, and the answer isn't "be the boss" or "make a
           fortune." It's to volunteer. To help the people who have the least.</p>
@@ -305,10 +389,10 @@
       </div>
     </section>
 
-    <!-- 12 · INTANGIBLES -->
-    <section class="slide" id="slide-12">
+    <!-- 14 · INTANGIBLES -->
+    <section class="slide" id="slide-14">
       <div class="slide__inner">
-        <p class="kicker">11 — THE INTANGIBLES</p>
+        <p class="kicker">13 — THE INTANGIBLES</p>
         <h2 class="title">Off the <span class="accent">spec sheet</span>.</h2>
         <div class="intangibles">
           <ul class="chips">
@@ -325,10 +409,10 @@
       </div>
     </section>
 
-    <!-- 13 · TESTIMONIAL -->
-    <section class="slide" id="slide-13">
+    <!-- 15 · TESTIMONIAL -->
+    <section class="slide" id="slide-15">
       <div class="slide__inner">
-        <p class="kicker">12 — TESTIMONIAL</p>
+        <p class="kicker">14 — TESTIMONIAL</p>
         <blockquote class="quote quote--big">"She bullied me from day one. I knew exactly what it meant, and I loved every
           second of it. I'm officially applying to be her personal golden retriever / in-house clown — full-time, one KPI:
           keep her smiling."</blockquote>
@@ -344,10 +428,10 @@
       </div>
     </section>
 
-    <!-- 14 · THE ASK -->
-    <section class="slide" id="slide-14">
+    <!-- 16 · THE ASK -->
+    <section class="slide" id="slide-16">
       <div class="slide__inner">
-        <p class="kicker">13 — THE ASK</p>
+        <p class="kicker">15 — THE ASK</p>
         <h2 class="title">Two <span class="accent">asks</span>.</h2>
         <div class="asks">
           <div class="ask">
@@ -364,8 +448,8 @@
       </div>
     </section>
 
-    <!-- 15 · CLOSING -->
-    <section class="slide slide--cover" id="slide-15">
+    <!-- 17 · CLOSING -->
+    <section class="slide slide--cover" id="slide-17">
       <div class="slide__inner">
         <h2 class="display closing">Zhanel.</h2>
         <p class="lede">Cybersecurity's best-kept secret. Not for much longer.</p>
@@ -381,7 +465,7 @@
   <button class="nav nav--next" id="next" aria-label="Next slide">›</button>
 
   <div class="hud">
-    <span class="counter mono" id="counter">01 / 15</span>
+    <span class="counter mono" id="counter">01 / 17</span>
     <nav class="dots" id="dots" aria-label="Slide navigation"></nav>
   </div>
 
