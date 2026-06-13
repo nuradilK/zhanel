@@ -171,6 +171,19 @@ em { color: var(--gold-soft); font-style: italic; }
 .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .photo.has-img .photo__label { display: none; }
 
+/* ---------- credentials ---------- */
+.creds { list-style: none; margin: 1.4rem 0; display: grid; gap: 0.8rem; }
+.cred {
+  border: 1px solid var(--line); border-left: 3px solid var(--purple);
+  border-radius: 12px; padding: 0.9rem 1.2rem;
+  background: linear-gradient(120deg, rgba(167,139,250,0.07), transparent);
+}
+.cred__deg {
+  display: block; font-family: var(--serif); font-weight: 500;
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem); line-height: 1.2;
+}
+.cred__sch { display: block; margin-top: 0.3rem; color: var(--muted); font-size: 0.82rem; letter-spacing: 0.04em; }
+
 /* ---------- trait map ---------- */
 .map { list-style: none; margin-top: 0.6rem; }
 .map__row {
