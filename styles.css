@@ -183,6 +183,7 @@ em { color: var(--gold-soft); font-style: italic; }
   font-size: clamp(1.15rem, 2.4vw, 1.6rem); line-height: 1.2;
 }
 .cred__sch { display: block; margin-top: 0.3rem; color: var(--muted); font-size: 0.82rem; letter-spacing: 0.04em; }
+.cred__detail { margin-top: 0.5rem; color: #cfcade; font-size: clamp(0.86rem, 1.4vw, 0.98rem); line-height: 1.55; font-weight: 300; }
 
 /* ---------- trait map ---------- */
 .map { list-style: none; margin-top: 0.6rem; }
